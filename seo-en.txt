@@ -1,0 +1,59 @@
+═══════════════════════════════════════════════════════════════
+BRICK SMASH —— Game Fact Sheet (English)
+Site: pipygames.com
+═══════════════════════════════════════════════════════════════
+
+[1. About the Game]
+Brick Smash is a landscape swipe-action web game set in a warm
+sunset demolition yard. Grab a two-handed sledgehammer and send
+bricks flying - every smash bursts into crumbs and dust with a
+satisfying crack. Chase bricks across the screen, smash as many
+as you can before one slips past you, and climb the leaderboard
+with chained demolitions.
+
+As your brick count grows, special bricks join the pile: golden
+bricks trigger a bullet-time slow-motion moment, armored bricks
+take three heavy hits before their steel bands fly off, and
+spinning bricks curve across the yard to keep your swings honest.
+
+Brick Smash is an HTML5 web game presented full-screen in
+landscape. No download or installation required - just open and
+play. Supports desktop (mouse / touchpad swipe) and mobile
+(touch swipe) input, with the sledgehammer following your
+pointer for weighty, arcade-style feedback.
+
+[2. How to Play]
+1. Controls:
+   - Swipe fast across a brick to smash it with the sledgehammer.
+   - Mobile: swipe anywhere with your finger.
+   - Desktop: click and swipe with the mouse.
+   - Slow, gentle touches only graze a brick for a small bonus.
+2. Scoring:
+   - Smash a brick: +10 points.
+   - Graze (slow touch): +5 points.
+   - Ranked mode: one brick slipping past ends the run.
+   - Casual mode: missed bricks cost -25 points (never below 0).
+3. Special bricks:
+   - Golden Brick (from 10 smashes): triggers slow motion for
+     1.5 seconds - line up huge combos while time crawls.
+   - Armored Brick (from 25 smashes): 3 hit points, steel bands
+     peel off piece by piece.
+   - Spinning Brick (from 25 smashes): curves through the air,
+     harder to track, worth the chase.
+4. Slow-motion meter: smashing a golden brick refills the meter
+   at the top right; while it lasts, everything moves in slow
+   motion so you can sweep multiple bricks in one arc.
+5. Game modes: Ranked (one miss ends the run) and Casual
+   (relaxed practice with point deductions for misses).
+
+[3. SEO Keywords]
+brick smash, sledgehammer game, brick breaker, smash game,
+swipe game, browser game, free online game, html5 game, web game,
+arcade game, casual game, demolition game, satisfying game,
+destroy bricks, hammer game, online smash game, pipygames,
+play brick smash, free smash game no download, stress relief game
+
+[4. Category]
+Primary: Arcade
+Secondary: Casual / Action / Relaxation
+Audience: All ages, casual players and satisfaction-video fans

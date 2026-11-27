@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<title>Brick Smash - Free Online Hammer Game</title>
+
+<!-- ==================== Open Graph / Twitter Card（社媒富媒体预览） ==================== -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="pipygames.com" />
+<meta property="og:title" content="Brick Smash - Swing the Hammer, Wreck the Yard!" />
+<meta property="og:description" content="Swipe fast to smash flying bricks with a giant hammer. Golden bricks slow time, armored bricks take 3 hits. Free to play!" />
+<meta property="og:image" content="assets/images/og-cover.jpg" />
+<meta property="og:url" content="https://pipygames.com" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Brick Smash - Free Online Hammer Game" />
+<meta name="twitter:description" content="Swing a giant hammer, shatter flying bricks into rubble and chase your best score. Free online arcade smash!" />
+<meta name="twitter:image" content="assets/images/og-cover.jpg" />
+<meta name="description" content="Brick Smash: a free online swipe-smash arcade game. Swing a giant hammer, shatter flying bricks into rubble, trigger slow motion and beat your best score." />
+<meta name="keywords" content="brick smash, hammer game, swipe game, smash game, free online game, arcade, demolition" />
+
+<!-- importmap：ES Module 规范 -->
+<script type="importmap">
+{
+  "imports": {}
+}
+</script>
+
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g transform='rotate(-35 50 50)'><rect x='18' y='44' width='50' height='12' rx='6' fill='%23a8763a'/><rect x='52' y='28' width='34' height='44' rx='10' fill='%238a929e' stroke='%234a525e' stroke-width='5'/></g></svg>" />
+</head>
+<body>
+<div id="app">
+  <canvas id="game-canvas"></canvas>
+
+  <!-- UI 根层（分享面板/Toast 由 JS 动态构建） -->
+  <div id="ui-root"></div>
+
+  <!-- ==================== 开屏（站点网址 → 加载进度） ==================== -->
+  <div id="splash">
+    <!-- 第 1 帧：站点品牌 -->
+    <div class="splash-phase" id="splash-site">
+      <div class="site-logo">pipygames<span>.com</span></div>
+      <p class="site-tip" data-i18n="splashSiteTip">Best free games, every week</p>
+    </div>
+
+    <!-- 第 2 帧：加载进度 -->
+    <div class="splash-phase" id="splash-loading">
+      <canvas id="splash-logo" width="460" height="240"></canvas>
+      <div class="load-bar-wrap">
+        <div class="load-bar"><div class="load-fill" id="load-fill"></div></div>
+        <p class="load-text"><span data-i18n="splashLoading">LOADING</span> <b id="load-pct">0%</b></p>
+      </div>
+      <button class="btn btn-primary splash-start" id="splash-start" data-i18n="splashTapToStart" style="visibility:hidden">TAP TO START</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

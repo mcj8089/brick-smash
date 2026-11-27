@@ -1,0 +1,23 @@
+Brick Smash — Game Info (English)
+==================================
+
+Title:
+Brick Smash — Sledgehammer Demolition Yard
+
+Category:
+Arcade (Action · Casual · Relaxation · 2D · Single-player · Browser · Free)
+
+TAGS:
+Arcade, Casual, Action, Relaxation, 2D, Single-player, Swipe Game, Slashing, Destruction, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Touch Controls, Mouse Controls, High-Score Chase
+
+Short Description:
+Brick Smash is a landscape swipe-action web game set in a warm sunset demolition yard. Grab a two-handed sledgehammer and send bricks flying — every smash bursts into crumbs and dust with a satisfying crack. Chase bricks across the screen, smash as many as you can before one slips past you, and climb the leaderboard with chained demolitions. Golden bricks trigger bullet-time slow motion, armored bricks take three heavy hits, and spinning bricks curve across the yard to keep your swings honest. No download, no install — just open and swipe.
+
+How to Play:
+The control is one motion: swipe fast across a brick and your sledgehammer comes down on it. On mobile you swipe anywhere with a finger; on desktop you click and swipe with the mouse. Slow, gentle touches only graze a brick for a small bonus, so speed is the whole game — a hard, fast arc is what breaks the brick, a lazy brush just earns a consolation point.
+
+Scoring rewards clean demolition. A smashed brick is worth +10 points; a grazing slow touch is +5. In Ranked mode, letting one brick slip past the end of the screen ends the run immediately — one miss, game over. In Casual mode, missed bricks cost you 25 points but never drop below zero, so you can practice your swings without the pressure.
+
+The brick pile gets interesting as you chain smashes. From your 10th smash, golden bricks start to appear — hitting one triggers 1.5 seconds of slow motion, and the slow-motion meter in the corner refills, so while time crawls you can sweep through multiple bricks in one big arc. From your 25th smash, armored bricks join in: they take three heavy hits before their steel bands fly off one by one. Spinning bricks also curve through the air, harder to track and more worth the chase.
+
+Two modes keep the game honest. Ranked is the leaderboard grind — every brick counts, one slip ends the run. Casual is the relaxed practice yard where you can swing freely, just dropping points for misses instead of losing everything. The sledgehammer follows your pointer with weighty, arcade-style feedback, and every crack sends dust and crumbs flying. Play full-screen in your browser on desktop or mobile — swipe, smash, breathe.
